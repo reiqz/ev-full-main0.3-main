@@ -1,0 +1,15 @@
+
+/* Global stylesheet (kept minimal). Map-specific styles moved to `Map.css`. */
+
+/* small tweaks for leaflet container (kept global so it's always applied) */
+.leaflet-container {
+	height: 70vh;
+	width: 100%;
+}
+
+/* Page background for Home, Map, Reviews to match Contact page */
+.page-background {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #dbeafe, #e0e7ff);
+  padding: 2rem 0;
+}
